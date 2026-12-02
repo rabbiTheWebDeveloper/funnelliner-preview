@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "bootstrap": "^5.2.3",
-    "next": "^13.4.12",
+    "next": "^15.5.29",
     "react": "18.2.0",
     "react-bootstrap": "^2.7.2",
     "react-dom": "18.2.0",
